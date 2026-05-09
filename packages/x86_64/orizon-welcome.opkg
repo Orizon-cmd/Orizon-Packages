@@ -1,0 +1,15 @@
+orizon-package 1
+name orizon-welcome
+version 0.1.0
+sha256 e6c8d41c8d9176c06dc4915381f2b80d6d4705bfd299abebba930c134df76c11
+payload:
+file /system/share/orizon-welcome.txt
+Welcome to Orizon OS packages.
+This file was installed from the official Orizon-Packages GitHub repository.
+Packages are verified twice: by the repository index and by the package payload hash.
+content-end
+post-install
+mkdir /workspace/packages
+append /workspace/packages/history.log orizon-welcome 0.1.0 installed from github
+echo post-install: orizon-welcome registered
+end-post-install

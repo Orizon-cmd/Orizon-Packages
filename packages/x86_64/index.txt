@@ -1,0 +1,5 @@
+index-version 1
+os Orizon OS
+arch x86_64
+channel main
+package orizon-welcome 0.1.0 packages/x86_64/orizon-welcome.opkg 559 55fc463e2f50145227a09b2e73d1a663feb2e865496551f67d4f5ac44f9d404d
